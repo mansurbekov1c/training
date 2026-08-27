@@ -1,0 +1,203 @@
+:root {
+  --bg: #141414;
+  --card: #1e1e1e;
+  --card-border: #2c2c2c;
+  --red: #e0342a;
+  --red-dim: #7a1f1c;
+  --white: #f4f2ee;
+  --gray: #9a9691;
+  --steel: #3d6b6b;
+  --steel-dim: #1f3939;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: var(--bg);
+  background-image:
+    radial-gradient(circle at 15% 5%, rgba(224, 52, 42, 0.08), transparent 40%),
+    radial-gradient(circle at 90% 90%, rgba(61, 107, 107, 0.1), transparent 45%);
+  color: var(--white);
+  font-family: "Inter", sans-serif;
+  padding: 28px 16px 40px;
+  min-height: 100vh;
+}
+.wrap {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+header {
+  margin-bottom: 22px;
+}
+.eyebrow {
+  font-family: "Oswald", sans-serif;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: var(--red);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+h1 {
+  font-family: "Oswald", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  line-height: 1.05;
+  margin-top: 6px;
+  text-transform: uppercase;
+}
+.fixed-plan {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+}
+.fixed-pill {
+  flex: 1;
+  background: linear-gradient(180deg, #232323, #191919);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  text-align: center;
+}
+.fixed-pill .num {
+  font-family: "Oswald", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--white);
+}
+.fixed-pill .lbl {
+  font-size: 10.5px;
+  color: var(--gray);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.day {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  padding: 16px 16px 14px;
+  margin-bottom: 12px;
+  position: relative;
+  overflow: hidden;
+}
+.day::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+}
+.day.endurance::before {
+  background: var(--steel);
+}
+.day.muscle::before {
+  background: var(--red);
+}
+.day.rest::before {
+  background: #555;
+}
+
+.day-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.day-name {
+  font-family: "Oswald", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.tag {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 20px;
+}
+.tag.endurance {
+  background: var(--steel-dim);
+  color: #8fd4d4;
+}
+.tag.muscle {
+  background: var(--red-dim);
+  color: #ff9c95;
+}
+.tag.rest {
+  background: #2a2a2a;
+  color: var(--gray);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  gap: 10px;
+}
+.row:last-child {
+  margin-bottom: 0;
+}
+.row-label {
+  width: 78px;
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gray);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.chip {
+  background: #141414;
+  border: 1px solid var(--card-border);
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-family: "Oswald", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--white);
+}
+.rest-note {
+  font-size: 13px;
+  color: var(--gray);
+}
+.meta {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--card-border);
+  font-size: 11.5px;
+  color: var(--gray);
+  display: flex;
+  justify-content: space-between;
+}
+.meta b {
+  color: var(--white);
+  font-weight: 600;
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 11.5px;
+  color: var(--gray);
+  line-height: 1.5;
+  padding: 12px 14px;
+  background: #1a1a1a;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+}
+footer b {
+  color: var(--white);
+}
